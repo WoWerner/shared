@@ -73,6 +73,8 @@ function  IntToCurrency(i: Longint): string;
 function  CurrencyToInt(s: string; bEuroM: boolean): Longint;
 Function  ZahlInString(n:Longint):String;
 Function  BoolInString(b:boolean):String;
+Function  Str2Bool(s: string):boolean;
+Function  Bool2Str(b: boolean):String;
 
 //Datum
 function AgeNow(const DateOfBird: TDateTime): Integer;
@@ -132,6 +134,10 @@ var
   bEuromodus         : boolean = false;
   bDebug             : boolean = true;
 
+const
+  sJa                  = 'Ja';
+  sNein                = 'Nein';
+
 {******************************************************************************}
 {******************************************************************************}
 
@@ -167,6 +173,18 @@ var
   sDebug : string = '';
 
 //****************************************************************
+
+Function Str2Bool(s: string):boolean;
+begin
+  result := (s = sJa);
+end;
+
+Function Bool2Str(b: boolean):String;
+begin
+  if b
+    then result := sJa
+    else result := sNein;
+end;
 
 function GetFileInfo(const AFileName: String; var FileWriteTime: TDateTime; var FileSize: Int64): Boolean;
 
@@ -761,7 +779,7 @@ end;
 function SQLiteDateFormat(d: TDateTime): string;
 
 begin
-  result := '"'+FormatDateTime('yyyy-mm-dd', d)+'"';
+  result := ''''+FormatDateTime('yyyy-mm-dd', d)+'''';
 end;
 
 {******************************************************************************}
