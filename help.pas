@@ -206,7 +206,7 @@ begin
                    begin
                      FileWriteTime := SystemTimeToDateTime(SystemTime);
                      FileSize      := SR.FindData.nFileSizeLow or (SR.FindData.nFileSizeHigh shl 32);
-                     Result := True;
+                     Result        := True;
                    end;
             end;
         SysUtils.FindClose(SR);
