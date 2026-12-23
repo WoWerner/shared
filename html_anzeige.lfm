@@ -1,0 +1,75 @@
+object frmHtmlAnzeige: TfrmHtmlAnzeige
+  Left = 424
+  Height = 680
+  Top = 103
+  Width = 1000
+  Caption = 'Anzeige'
+  ClientHeight = 680
+  ClientWidth = 1000
+  Position = poScreenCenter
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object Panel1: TPanel
+    Left = 0
+    Height = 47
+    Top = 633
+    Width = 1000
+    Align = alBottom
+    ClientHeight = 47
+    ClientWidth = 1000
+    TabOrder = 0
+    object Panel2: TPanel
+      Left = 829
+      Height = 45
+      Top = 1
+      Width = 170
+      Align = alRight
+      BevelOuter = bvNone
+      ClientHeight = 45
+      ClientWidth = 170
+      TabOrder = 0
+      object BitBtn1: TBitBtn
+        Left = 88
+        Height = 30
+        Top = 8
+        Width = 75
+        Default = True
+        DefaultCaption = True
+        Kind = bkYes
+        ModalResult = 6
+        TabOrder = 0
+      end
+      object BitBtn2: TBitBtn
+        Left = 8
+        Height = 30
+        Top = 8
+        Width = 75
+        Cancel = True
+        DefaultCaption = True
+        Kind = bkNo
+        ModalResult = 7
+        TabOrder = 1
+      end
+    end
+  end
+  object HTMLPanel: TIpHtmlPanel
+    Left = 0
+    Height = 633
+    Top = 0
+    Width = 1000
+    Align = alClient
+    FixedTypeface = 'Courier New'
+    DefaultTypeFace = 'default'
+    DefaultFontSize = 12
+    FlagErrors = False
+    PrintSettings.MarginLeft = 0.5
+    PrintSettings.MarginTop = 0.5
+    PrintSettings.MarginRight = 0.5
+    PrintSettings.MarginBottom = 0.5
+    PrintSettings.Preview.Left = 480
+    PrintSettings.Preview.Top = 270
+    PrintSettings.Preview.Width = 1440
+    PrintSettings.Preview.Height = 810
+    TabOrder = 1
+  end
+end
