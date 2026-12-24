@@ -2,21 +2,21 @@ object frmAusgabe: TfrmAusgabe
   Left = 236
   Height = 600
   Top = 148
-  Width = 800
+  Width = 854
   Caption = 'Ausgabe'
   ClientHeight = 600
-  ClientWidth = 800
-  LCLVersion = '4.4.0.0'
+  ClientWidth = 854
+  LCLVersion = '4.8.0.0'
   WindowState = wsMaximized
   OnShow = FormShow
   object Panel1: TPanel
     Left = 0
     Height = 42
     Top = 558
-    Width = 800
+    Width = 854
     Align = alBottom
     ClientHeight = 42
-    ClientWidth = 800
+    ClientWidth = 854
     TabOrder = 0
     object btnPrint: TButton
       Left = 8
@@ -28,7 +28,7 @@ object frmAusgabe: TfrmAusgabe
       OnClick = btnPrintClick
     end
     object Panel2: TPanel
-      Left = 536
+      Left = 590
       Height = 40
       Top = 1
       Width = 263
@@ -83,7 +83,7 @@ object frmAusgabe: TfrmAusgabe
     Left = 0
     Height = 558
     Top = 0
-    Width = 800
+    Width = 854
     Align = alClient
     Font.Height = -13
     Font.Name = 'Courier New'
@@ -523,6 +523,7 @@ object frmAusgabe: TfrmAusgabe
       'Memo'
     )
     VisibleSpecialChars = [vscSpace, vscTabAtLast]
+    RightEdge = 300
     SelectedColor.BackPriority = 50
     SelectedColor.ForePriority = 50
     SelectedColor.FramePriority = 50

@@ -23,7 +23,7 @@ type
   TfrmHtmlAnzeige = class(TForm)
     BitBtn1: TBitBtn;
     BitBtn2: TBitBtn;
-    HTMLPanel: TIpHtmlPanel;
+    HtmlPanel: TIpHtmlPanel;
     Panel1: TPanel;
     Panel2: TPanel;
     procedure FormCreate(Sender: TObject);

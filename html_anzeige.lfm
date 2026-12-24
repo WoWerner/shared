@@ -52,7 +52,7 @@ object frmHtmlAnzeige: TfrmHtmlAnzeige
       end
     end
   end
-  object HTMLPanel: TIpHtmlPanel
+  object HtmlPanel: TIpHtmlPanel
     Left = 0
     Height = 633
     Top = 0
